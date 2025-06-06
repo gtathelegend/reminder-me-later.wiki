@@ -13,7 +13,7 @@ Built with Flask and deployed on Render.
 
 **🌐 Live Demo**
 
-🔗 [https://remind-me-later.onrender.com](https://remind-me-later.onrender.com)
+🔗 [https://reminder-me-later.onrender.com](https://reminder-me-later.onrender.com)
 
 **📁 Project Structure**
 remind-me-later/
