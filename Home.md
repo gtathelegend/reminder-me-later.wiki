@@ -1,8 +1,8 @@
-**# Remind-Me-Later Project Documentation**
+**Remind-Me-Later Project Documentation**
 
-**## 🕒 Remind-Me-Later**
+**🕒 Remind-Me-Later**
 A minimalist web app to schedule and store message reminders via Email or SMS.
-Built with Flask, inspired by PhonePe/Paytm-style UI, and deployed on Render.
+Built with Flask and deployed on Render.
 
 **🚀 Features**
 • Add reminders with date & time
@@ -37,7 +37,7 @@ remind-me-later/
 
 **🔧 Local Setup Instructions**
 1. Clone the Repository
-   git clone https://github.com/your-username/remind-me-later.git
+   git clone https://github.com/gtathelegend/remind-me-later.git
    cd remind-me-later
 
 2. Set Up Virtual Environment (Optional)
